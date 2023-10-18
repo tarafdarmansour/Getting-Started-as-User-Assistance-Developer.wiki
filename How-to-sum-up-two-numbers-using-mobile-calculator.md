@@ -1,7 +1,8 @@
 # 1. Open calculator
 1. Go to Program list on your phone.
 2. Touch the calculator's icon to open it.
-## If you can not find Calculator's icon, then use this instuction:
+
+_If you can not find Calculator's icon, then use this instuction:_
 1. Go to the Programs list.
 2. Touch the Search box.
 3. Enter "calculator" word.
