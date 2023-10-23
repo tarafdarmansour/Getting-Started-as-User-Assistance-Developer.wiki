@@ -22,6 +22,8 @@ In 17.7.5 build Microsoft solved these problems from Developer Community:
 
 ### Example
 
-Here I bring some examples that solved in 17.7.5:
+Here you can see some examples that solved in 17.7.5:
 
 - ![Build hangs for ASP.NET Core project when using Visual Studio 2022](https://github.com/tarafdarmansour/Getting-Started-as-User-Assistance-Developer/blob/master/Build%20hangs%20for%20ASP.NET%20Core%20project%20when%20using%20Visual%20Studio%202022.png)
+
+- ![Document outline function so slow.](https://github.com/tarafdarmansour/Getting-Started-as-User-Assistance-Developer/blob/master/document%20outline%20function%20so%20slow.png)
